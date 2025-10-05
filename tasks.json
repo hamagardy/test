@@ -1,0 +1,100 @@
+[
+  {
+    "title": "دانانی کامێرەکانی ئۆفیس و ژووری کاشێر",
+    "date": "2025-09-13",
+    "note": "",
+    "status": "Finished",
+    "priority": "High"
+  },
+  {
+    "title": "دروستکردنی بەرنامەی کوالێتی کۆنترۆل",
+    "date": "2025-09-30",
+    "note": "",
+    "status": "In Progress",
+    "priority": "Medium"
+  },
+  {
+    "title": "کڕینی جانتای لاپتۆپ ",
+    "date": "2025-09-13",
+    "note": "",
+    "status": "Finished",
+    "priority": "Medium"
+  },
+  {
+    "title": "نوێکردنەوە ڕاوتەرکانی کارگەی مامزاوە ",
+    "date": "2025-09-30",
+    "note": "گرنگە سعرەکان دڵنیا بینەوە چێک بکە لە کارگە",
+    "status": "Not Started",
+    "priority": "High"
+  },
+  {
+    "title": "دانانی تیڤی کامێرەکان بۆ ژووری سەرچاوە مرۆیەکان",
+    "date": "2025-09-30",
+    "note": "",
+    "status": "Not Started",
+    "priority": "High"
+  },
+  {
+    "title": "دانانی کێبڵەکانی ژووری HR معملی نوێ",
+    "date": "2025-09-30",
+    "note": "",
+    "status": "Not Started",
+    "priority": "Medium"
+  },
+  {
+    "title": "دانانی کامێرەی بەشی بۆتڵڵ معمل مامزاوە",
+    "date": "2025-09-16",
+    "note": "",
+    "status": "Finished",
+    "priority": "High"
+  },
+  {
+    "title": "دانانی کامێرەی سەر بۆکی لەیلا ",
+    "date": "2025-09-16",
+    "note": "",
+    "status": "Finished",
+    "priority": "High"
+  },
+  {
+    "title": "چێکردنەوە gps  مەندوبەکان وەهەروەها ئاگادار بوون لە ڕیمۆتی هەمووی",
+    "date": "2025-09-30",
+    "note": "",
+    "status": "In Progress",
+    "priority": "High"
+  },
+  {
+    "title": "ئامادەکردنی لاپتۆپ بغداد",
+    "date": "2025-09-30",
+    "note": "",
+    "status": "In Progress",
+    "priority": "Medium"
+  },
+  {
+    "title": " سەرپەرشتی Helptech دابینکردنی ئینتەرنێتی فایبەر بۆ ژووری HR معملی نوێ دانانی سویچەکان",
+    "date": "2025-09-18",
+    "note": "",
+    "status": "In Progress",
+    "priority": "High"
+  },
+  {
+    "title": "دانانی کامێرەی چاودێری بۆ مەخزەنی بغداد",
+    "date": "2025-09-30",
+    "note": "",
+    "status": "In Progress",
+    "priority": "High"
+  },
+  {
+    "title": "ئامادەکردنی لیستی مۆبایل و تابلێتەکانی مەندوبکان",
+    "date": "2025-09-23",
+    "note": "",
+    "status": "In Progress",
+    "priority": "Medium"
+  },
+  {
+    "title": "کۆکردنەوە داتای لۆکەیشنەکانی گشت مەعمیلەکانی شارەکان",
+    "date": "2025-09-30",
+    "note": "",
+    "status": "In Progress",
+    "priority": "Medium"
+  }
+]
